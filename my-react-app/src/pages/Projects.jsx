@@ -1,0 +1,93 @@
+import { ArrowUpRight, Github } from "lucide-react";
+import SectionHeading from "../components/SectionHeading";
+const projects = [
+  {
+    title: "Brew Tayo Coffee Shop",
+    description:
+      "A simple web project built using HTML, CSS, and JavaScript only. This project demonstrates a basic front-end setup without frameworks or libraries — just pure, beginner-friendly code. Brew Tayo is a website designed to showcase a coffee-inspired theme. It focuses on clean layout, simple styling, and interactive elements powered by vanilla JavaScript.",
+    image: "/projects/brew-tayo.png",
+    stack: ["HTML", "CSS", "JavaScript"],
+    liveUrl: "https://glnplmrqz.github.io/brew-tayo/",
+    sourceUrl: "https://github.com/glnplmrqz/brew-tayo",
+  },
+
+  {
+    title: "GLGMNHS Mock-up Website",
+    description:
+      "A modern and responsive school website mock-up for General Licerio Geronimo Memorial National High School (GLGMNHS). This project is created as a frontend web design and development mock-up, focusing on modern UI/UX, responsive layouts, school branding, and accessible navigation.",
+    image: "/projects/glgmnhs.png",
+    stack: ["HTML", "CSS", "JavaScript"],
+    liveUrl: "https://glnplmrqz.github.io/glgmnhs-mock-up/",
+    sourceUrl: "https://github.com/glnplmrqz/glgmnhs-mock-up",
+  },
+
+  {
+    title: "Coffee Shop POS System",
+    description:
+      "A simple, lightweight Point of Sale (POS) system for coffee shops built with Python and Tkinter. No database required - perfect for small businesses or learning purposes.",
+    image: "/projects/Coffee Shop.png",
+    stack: ["Python"],
+    sourceUrl: "https://github.com/glnplmrqz/coffee-shop-pos",
+  },
+
+  {
+    title: "Colegio de Montalban Mock-up Website",
+    description:
+      "This project is a mock-up website designed for Colegio de Montalban, created to demonstrate fundamental web development skills and best practices. It highlights responsive design, clean UI, and interactive features using pure HTML, CSS, and JavaScript. The goal is to showcase how modern web technologies can be applied to build professional, accessible, and fast-loading",
+    image: "/projects/cdm-mock.png",
+    stack: ["HTML", "CSS", "JavaScript"],
+    liveUrl: "https://glnplmrqz.github.io/cdm-website-project/",
+    sourceUrl: "https://github.com/glnplmrqz/cdm-website-project",
+  },
+
+  {
+    title: "First Website Project",
+    description:
+      "A responsive website project for the Asian Institute of Computer Studies (AICS) - Montalban Branch Senior High School (SHS) department. Built as a practice project to demonstrate web development skills.",
+    image: "/projects/website-shs.png",
+    stack: ["HTML", "CSS", "JavaScript"],
+    liveUrl: "https://glnplmrqz.github.io/website-shs/",
+    sourceUrl: "https://github.com/glnplmrqz/website-shs",
+  },
+];
+export default function Projects() {
+  return (
+    <div className="page-content inner-page">
+      <SectionHeading title="Projects" />
+      <div className="project-grid">
+        {projects.map((p) => (
+          <article className="project-card" key={p.title}>
+            <div className="project-visual">
+              <img src={p.image} alt={`${p.title} preview`} loading="lazy" />
+            </div>
+            <div className="project-body">
+              <h2>{p.title}</h2>
+              <p>{p.description}</p>
+              <div className="tag-row">
+                {p.stack.map((t) => (
+                  <span key={t}>{t}</span>
+                ))}
+              </div>
+              <div className="project-links">
+                {p.liveUrl && (
+                  <a href={p.liveUrl} aria-label="Project link" target="_blank">
+                    <ArrowUpRight size={16} /> Live Preview
+                  </a>
+                )}
+                {p.sourceUrl && (
+                  <a
+                    href={p.sourceUrl}
+                    aria-label="GitHub repository"
+                    target="_blank"
+                  >
+                    <Github size={16} /> Source Code
+                  </a>
+                )}
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,221 @@
+import { Github, Linkedin, Mail, Send, ArrowUpRight } from "lucide-react";
+import { Link } from "react-router-dom";
+import PixelTransition from "../components/PixelTransition";
+import LogoLoop from "../components/LogoLoop";
+import { projects } from "../data/projects";
+import { skillGroups } from "../data/skills";
+
+const skillLogos = skillGroups.flatMap(({ items }) =>
+  items.map(({ name, image }) => ({
+    src: image,
+    alt: `${name} logo`,
+    title: name,
+  })),
+);
+const homeProjectTitles = [
+  "Brew Tayo Coffee Shop",
+  "GLGMNHS Mock-up Website",
+  "Colegio de Montalban Mock-up Website",
+];
+const homeProjects = homeProjectTitles.map((title) => {
+  const project = projects.find((item) => item.title === title);
+  if (!project) {
+    throw new Error(
+      `Homepage project "${title}" is missing from the project list.`,
+    );
+  }
+  return project;
+});
+
+const certificateFiles = [
+  "freeCodeCamp Responsive Web Design.webp",
+  "freeCodeCamp JavaScript Certification.webp",
+  "Foundational C Sharp with Microsoft Certificate.webp",
+  "Hackerrank Certificate.webp",
+  "Zuitt Bootcamp - Prompt Publish Flex Stand Out in the Job Market.webp",
+  "Basic Web Development Workshop - Certificate of Participation.webp",
+];
+const certificates = certificateFiles.map((file) => ({
+  title: file.replace(/\.webp$/i, ""),
+  src: `/achievements/${encodeURI(file)}`,
+}));
+
+export default function Home() {
+  return (
+    <div className="page-content">
+      <section className="hero-section">
+        <div className="profile-row">
+          <div className="avatar-frame">
+            <PixelTransition
+              firstContent={
+                <div className="avatar-content avatar-front">
+                  {" "}
+                  <img
+                    style={{ width: "100%", height: "100%" }}
+                    src="/images/profile-avatar.jpg"
+                    alt="Profile Avatar"
+                  />
+                </div>
+              }
+              secondContent={
+                <div className="avatar-content avatar-back">
+                  <img
+                    src="/images/profile-pic.png"
+                    style={{ width: "100%", height: "100%" }}
+                    alt="Profile Pic"
+                  />
+                </div>
+              }
+              gridSize={12}
+              pixelColor="#000000"
+              animationStepDuration={0.4}
+              once={false}
+              className="profile-pixel"
+            />
+          </div>
+          <div className="profile-copy">
+            <h2>Glen Paul Marquez</h2>
+            <p>Web Developer</p>
+            <div className="social-links">
+              <a
+                href="https://github.com/glnplmrqz"
+                aria-label="GitHub"
+                target="_blank"
+              >
+                <Github size={17} />
+              </a>
+              <a
+                href="https://www.linkedin.com/in/glnplmrqz"
+                aria-label="LinkedIn"
+                target="_blank"
+              >
+                <Linkedin size={17} />
+              </a>
+              <a
+                href="https://t.me/glnplmrqz"
+                aria-label="Telegram"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Send size={17} />
+              </a>
+              <a
+                href="mailto:glenpaulmarquez01@gmail.com"
+                aria-label="Email"
+                target="_blank"
+              >
+                <Mail size={17} />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <h1 className="hero-title">
+          I Design, Build & <span>Scale.</span>
+        </h1>
+        <p className="hero-description">
+          I'm a currently a 4th year student at Colegio de Montalban. I am
+          pursuing a{" "}
+          <strong>
+            Bachelor of Technology and Livelihood Education Major in Information
+            and Communications Technology
+          </strong>
+          . My tech stacks includes{" "}
+          <strong>HTML, CSS, JavaScript, React and Bootstrap</strong>. I enjoy
+          turning ideas into functional, clean, responsive web solutions.
+        </p>
+        <a
+          className="resume-button"
+          href="https://drive.google.com/file/d/1SjJnZJsscyHlvPjLsdx_eEhTRYWt4hPW/view?usp=sharing"
+          target="_blank"
+          rel="noreferrer"
+        >
+          View Resume <ArrowUpRight size={15} />
+        </a>
+      </section>
+
+      <section
+        className="home-projects"
+        aria-labelledby="home-projects-heading"
+      >
+        <div className="home-section-heading">
+          <h2 id="home-projects-heading">Projects</h2>
+          <Link to="/projects" className="text-link">
+            Explore projects <ArrowUpRight size={15} />
+          </Link>
+        </div>
+        <div className="project-grid home-project-grid">
+          {homeProjects.map(({ title, description, image, stack }) => (
+            <Link
+              className="project-card home-project-card"
+              key={title}
+              to="/projects"
+              aria-label={`Explore ${title} and more projects`}
+            >
+              <div className="project-visual">
+                <img src={image} alt="" loading="lazy" />
+              </div>
+              <div className="project-body">
+                <h3>{title}</h3>
+                <p>{description}</p>
+                <div className="tag-row">
+                  {stack.map((technology) => (
+                    <span key={technology}>{technology}</span>
+                  ))}
+                </div>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="home-skills" aria-labelledby="home-skills-heading">
+        <div className="home-section-heading">
+          <h2 id="home-skills-heading">Skills & Technologies</h2>
+          <Link to="/skills" className="text-link">
+            View skills <ArrowUpRight size={15} />
+          </Link>
+        </div>
+        <LogoLoop
+          logos={skillLogos}
+          speed={75}
+          logoHeight={48}
+          gap={56}
+          labels="below"
+          pauseOnHover={false}
+          scaleOnHover
+          ariaLabel="Skills and technologies"
+          className="home-skill-loop"
+        />
+      </section>
+
+      <section
+        className="home-certificates"
+        aria-labelledby="home-certificates-heading"
+      >
+        <div className="home-section-heading">
+          <h2 id="home-certificates-heading">Certificates</h2>
+          <Link to="/achievements" className="text-link">
+            Explore achievements <ArrowUpRight size={15} />
+          </Link>
+        </div>
+        <div className="achievement-grid home-certificate-grid">
+          {certificates.map(({ title, src }) => (
+            <figure className="achievement-card" key={src}>
+              <a
+                className="achievement-image"
+                href={src}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`Open ${title} certificate`}
+              >
+                <img src={src} alt={title} loading="lazy" decoding="async" />
+              </a>
+              <figcaption>{title}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+    </div>
+  );
+}
