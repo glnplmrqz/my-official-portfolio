@@ -1,6 +1,8 @@
 import SectionHeading from "../components/SectionHeading";
 
 const achievementFiles = [
+  "Google AI Educator 4.webp",
+  "Google AI Educator 3.webp",
   "Google AI Educator 2.webp",
   "Google AI Educator 1.webp",
   "freeCodeCamp JavaScript Certification.webp",
