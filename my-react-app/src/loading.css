@@ -7,16 +7,12 @@
   align-items: center;
   min-height: 100vh;
   overflow: hidden;
-  background: var(--bg, #fff);
-  color: var(--text, #1d2229);
+  background: #fff;
+  color: #1d2229;
   font-family: "Poppins", sans-serif;
 }
 
 .loading-screen .loader {
-  --path: var(--strong, #5628ee);
-  --dot: var(--text, #2f3545);
-  --duration: 1.8s;
-
   width: 44px;
   height: 44px;
   position: relative;
@@ -31,11 +27,11 @@
   border-radius: 50%;
   position: absolute;
   display: block;
-  background: var(--dot);
+  background: #2f3545;
   top: 37px;
   left: 19px;
   transform: translate(-18px, -18px);
-  animation: dotRect var(--duration) cubic-bezier(0.785, 0.135, 0.15, 0.86)
+  animation: dotRect 1.8s cubic-bezier(0.785, 0.135, 0.15, 0.86)
     infinite;
 }
 
@@ -49,7 +45,7 @@
 .loading-screen .loader svg polygon,
 .loading-screen .loader svg circle {
   fill: none;
-  stroke: var(--path);
+  stroke: #5628ee;
   stroke-width: 10px;
   stroke-linejoin: round;
   stroke-linecap: round;
@@ -58,21 +54,21 @@
 .loading-screen .loader svg polygon {
   stroke-dasharray: 145 76 145 76;
   stroke-dashoffset: 0;
-  animation: pathTriangle var(--duration) cubic-bezier(0.785, 0.135, 0.15, 0.86)
+  animation: pathTriangle 1.8s cubic-bezier(0.785, 0.135, 0.15, 0.86)
     infinite;
 }
 
 .loading-screen .loader svg rect {
   stroke-dasharray: 192 64 192 64;
   stroke-dashoffset: 0;
-  animation: pathRect var(--duration) cubic-bezier(0.785, 0.135, 0.15, 0.86)
+  animation: pathRect 1.8s cubic-bezier(0.785, 0.135, 0.15, 0.86)
     infinite;
 }
 
 .loading-screen .loader svg circle {
   stroke-dasharray: 150 50 150 50;
   stroke-dashoffset: 75;
-  animation: pathCircle var(--duration) cubic-bezier(0.785, 0.135, 0.15, 0.86)
+  animation: pathCircle 1.8s cubic-bezier(0.785, 0.135, 0.15, 0.86)
     infinite;
 }
 
@@ -83,7 +79,7 @@
 .loading-screen .loader.triangle:before {
   left: 21px;
   transform: translate(-10px, -18px);
-  animation: dotTriangle var(--duration)
+  animation: dotTriangle 1.8s
     cubic-bezier(0.785, 0.135, 0.15, 0.86) infinite;
 }
 
