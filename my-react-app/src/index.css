@@ -277,6 +277,8 @@ a {
 
 .home-skill-loop {
   margin-top: 22px;
+  overflow: hidden;
+  max-width: 100%;
 }
 
 .home-skill-loop .logoloop__item::before {
