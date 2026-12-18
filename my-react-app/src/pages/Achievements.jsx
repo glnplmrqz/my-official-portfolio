@@ -1,4 +1,5 @@
 import SectionHeading from "../components/SectionHeading";
+import AnimatedContent from '../components/AnimatedContent';
 
 const achievementFiles = [
   "Google AI Educator 4.webp",
@@ -50,6 +51,15 @@ export default function Achievements() {
         title="Achievements"
         description="Certificates, training, and event participation."
       />
+       <AnimatedContent
+        distance={140}
+        direction="vertical"
+        duration={1.4}
+        ease="power3.out"
+        blur={4}
+        stagger={0.08}
+        threshold={0.1}
+      >
       <div className="achievement-grid">
         {achievements.map(({ title, src }) => (
           <figure className="achievement-card" key={src}>
@@ -66,6 +76,7 @@ export default function Achievements() {
           </figure>
         ))}
       </div>
+      </AnimatedContent>
     </div>
   );
 }

@@ -9,14 +9,19 @@ export const skillGroups = [
       { name: "Bootstrap", image: "/images/bootstrap.png" }
     ]
   },
+
   {
     name: "Backend",
     items: [
-      { name: "Python", image: "/images/Python.png" },
+      { name: "C", image:"/images/C.png"},
+      { name: "C++", image:"/images/C++.png"},
+      { name: "C#", image: "/images/C-Sharp.png" },
       { name: "Java", image: "/images/Java.png" },
-      { name: "C#", image: "/images/C-Sharp.png" }
+      { name: "Python", image: "/images/Python.png" },
+      { name: "PHP", image: "/images/php.png" },
     ]
   },
+
   {
     name: "Tools & Workflow",
     items: [

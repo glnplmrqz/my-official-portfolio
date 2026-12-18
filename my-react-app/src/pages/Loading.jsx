@@ -20,7 +20,6 @@ export default function Loading() {
           <rect height="64" width="64" y="8" x="8"></rect>
         </svg>
       </div>
-      <span className="visually-hidden">Loading portfolio...</span>
     </div>
   );
 }

@@ -7,6 +7,7 @@ export const projects = [
     image: "/projects/brew-tayo.png",
     stack: ["HTML", "CSS", "JavaScript"]
   },
+
   {
     title: "GLGMNHS Mock-up Website",
     type: "Simple Personal Project",
@@ -15,6 +16,7 @@ export const projects = [
     image: "/projects/glgmnhs.png",
     stack: ["HTML", "CSS", "JavaScript"]
   },
+
   {
     title: "Coffee Shop POS System",
     type: "Simple Personal Project",
@@ -23,6 +25,7 @@ export const projects = [
     image: "/projects/Coffee Shop.png",
     stack: ["Python"]
   },
+
   {
     title: "Colegio de Montalban Mock-up Website",
     type: "Simple Personal Project",
@@ -31,6 +34,7 @@ export const projects = [
     image: "/projects/cdm-mock.png",
     stack: ["HTML", "CSS", "JavaScript"]
   },
+  
   {
     title: "First Website Project",
     type: "Simple Personal Project",

@@ -1,5 +1,7 @@
 import { ArrowUpRight, Github } from "lucide-react";
 import SectionHeading from "../components/SectionHeading";
+import AnimatedContent from "../components/AnimatedContent";
+
 const projects = [
   {
     title: "Brew Tayo Coffee Shop",
@@ -54,6 +56,15 @@ export default function Projects() {
   return (
     <div className="page-content inner-page">
       <SectionHeading title="Projects" />
+      <AnimatedContent
+        distance={140}
+        direction="vertical"
+        duration={1.4}
+        ease="power3.out"
+        blur={4}
+        stagger={0.08}
+        threshold={0.1}
+      >
       <div className="project-grid">
         {projects.map((p) => (
           <article className="project-card" key={p.title}>
@@ -88,6 +99,7 @@ export default function Projects() {
           </article>
         ))}
       </div>
+      </AnimatedContent>
     </div>
   );
 }

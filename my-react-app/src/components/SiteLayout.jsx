@@ -27,7 +27,7 @@ export default function SiteLayout({ children, dark, onToggleTheme }) {
       </header>
       <main className="site-main">{children}</main>
       <footer className="site-footer">
-        <span>&copy; Designed and Developed by <strong>Glen Paul Marquez</strong></span>
+        <span>Designed and Developed by <strong>Glen Paul Marquez</strong></span>
       </footer>
     </>
   );

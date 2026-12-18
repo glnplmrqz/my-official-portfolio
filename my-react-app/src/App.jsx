@@ -8,22 +8,29 @@ import Achievements from "./pages/Achievements.jsx";
 import Loading from "./pages/Loading.jsx";
 
 export default function App() {
+  
+  // Loading Screen
   const [isLoading, setIsLoading] = useState(true);
+
+  // Dark Mode
   const [dark, setDark] = useState(() => {
     const saved = localStorage.getItem("gp-theme");
     return saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
   });
 
+  // For Loading
   useEffect(() => {
     const timer = window.setTimeout(() => setIsLoading(false), 1800);
     return () => window.clearTimeout(timer);
   }, []);
 
+  // For Dark Mode
   useEffect(() => {
     document.documentElement.dataset.theme = dark ? "dark" : "light";
     localStorage.setItem("gp-theme", dark ? "dark" : "light");
   }, [dark]);
 
+  // Location After Loading
   const location = useLocation();
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
@@ -32,6 +39,14 @@ export default function App() {
   if (isLoading) {
     return <Loading />;
   }
+
+  // Avoid Right Clicking
+  const disableRightClick = (event) => {
+    event.preventDefault();
+  }
+
+  // For Right Clicking Functionality
+  document.addEventListener("contextmenu", disableRightClick);
 
   return (
     <SiteLayout dark={dark} onToggleTheme={() => setDark(v => !v)}>
