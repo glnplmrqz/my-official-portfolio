@@ -7,6 +7,8 @@
   background: #fff;
   font-synthesis: none;
 }
+
+/* Light Mode */
 :root[data-theme="light"] {
   --bg: #fff;
   --surface: #fff;
@@ -20,6 +22,7 @@
   --buttonFontColor: #fff;
 }
 
+/* Dark Mode */
 :root[data-theme="dark"] {
   --bg: #000;
   --surface: #181d24;
@@ -58,6 +61,7 @@ a {
   text-decoration: none;
 }
 
+/* From Site Header.jsx */
 .site-header {
   height: 58px;
   border-bottom: 1px solid var(--line);
@@ -112,6 +116,7 @@ a {
   place-items: center;
 }
 
+/* Site Main */
 .site-main {
   min-height: calc(100vh - 110px);
 }
@@ -257,6 +262,7 @@ a {
   margin-left: 3px;
 }
 
+/* Home Section */
 .home-skills,
 .home-projects,
 .home-certificates {
@@ -364,6 +370,7 @@ a {
   align-items: center;
 }
 
+/* Footer */
 .site-footer {
   max-width: 780px;
   border-top: 1px solid var(--line);
@@ -406,6 +413,7 @@ a {
   background: var(--surface);
 }
 
+/* Skills Section */
 .content-panel h2,
 .skill-group h2 {
   font-size: 16px;
@@ -495,6 +503,7 @@ a {
   transform: scale(1.08);
 }
 
+/* Dark Mode */
 :root[data-theme="dark"] .skill-logo {
   border: 1px solid rgba(17, 24, 39, 0.12);
   background-color: #fff;
@@ -508,6 +517,7 @@ a {
   object-fit: contain;
 }
 
+/* Project Section */
 .project-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -598,6 +608,7 @@ a {
   color: var(--accent);
 }
 
+/* Achievement Section */
 .achievement-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
