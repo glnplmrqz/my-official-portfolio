@@ -28,7 +28,8 @@ export const skillGroups = [
       { name: "GitHub", image: "/images/github.png" },
       { name: "Git", image: "/images/git.png" },
       { name: "Canva", image: "/images/canva.png" },
-      { name: "Vercel", image: "/images/vercel.png" }
+      { name: "Vercel", image: "/images/vercel.png" },
+      { name: "VS Code", image: "/images/vscode.png"}
     ]
   }
 ];
