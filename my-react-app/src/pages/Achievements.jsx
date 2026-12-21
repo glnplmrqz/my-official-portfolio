@@ -1,5 +1,7 @@
 import SectionHeading from "../components/SectionHeading";
-import AnimatedContent from '../components/AnimatedContent';
+import AnimatedContent from "../components/AnimatedContent";
+import Antigravity from "../components/Antigravity";
+import "../background-animation.css";
 
 const achievementFiles = [
   "Google AI Educator 4.webp",
@@ -46,37 +48,69 @@ const achievements = achievementFiles.map((file) => {
 
 export default function Achievements() {
   return (
-    <div className="page-content inner-page">
-      <SectionHeading
-        title="Achievements"
-        description="Certificates, training, and event participation."
-      />
-       <AnimatedContent
-        distance={140}
-        direction="vertical"
-        duration={1.4}
-        ease="power3.out"
-        blur={4}
-        stagger={0.08}
-        threshold={0.1}
-      >
-      <div className="achievement-grid">
-        {achievements.map(({ title, src }) => (
-          <figure className="achievement-card" key={src}>
-            <a
-              className="achievement-image"
-              href={src}
-              target="_blank"
-              rel="noreferrer"
-              aria-label={`Open ${title} image in a new tab`}
-            >
-              <img src={src} alt={title} loading="lazy" decoding="async" />
-            </a>
-            <figcaption>{title}</figcaption>
-          </figure>
-        ))}
+    <div className="home-page">
+      {/* Full-page animated background */}
+      <div className="antigravity-background">
+        <Antigravity
+          colors={["#5227FF", "#830000", "#ffd166", "#d6065d"]}
+          colorMode="flow"
+          count={900}
+          magnetRadius={9}
+          ringRadius={7}
+          particleSize={0.36}
+          autoAnimate
+          clickRipple
+          colorSpeed={0.05}
+          particleShape="box"
+          particleVariance={1}
+          fieldMode="attract"
+          fieldStrength={10}
+          waveAmplitude={1}
+          waveCount={3}
+          waveSpeed={0.4}
+          rotationSpeed={0}
+          pulseSpeed={1.9}
+          depthFactor={1}
+          ambient={0.25}
+          lerpSpeed={0.05}
+          clickBurst
+          interactive={false}
+          intro
+          lightMode={true}
+        />
       </div>
-      </AnimatedContent>
+      <div className="page-content inner-page">
+        <SectionHeading
+          title="Achievements"
+          description="Certificates, training, and event participation."
+        />
+        <AnimatedContent
+          distance={140}
+          direction="vertical"
+          duration={1.4}
+          ease="power3.out"
+          blur={4}
+          stagger={0.08}
+          threshold={0.1}
+        >
+          <div className="achievement-grid">
+            {achievements.map(({ title, src }) => (
+              <figure className="achievement-card" key={src}>
+                <a
+                  className="achievement-image"
+                  href={src}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`Open ${title} image in a new tab`}
+                >
+                  <img src={src} alt={title} loading="lazy" decoding="async" />
+                </a>
+                <figcaption>{title}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </AnimatedContent>
+      </div>
     </div>
   );
 }

@@ -1,6 +1,8 @@
 import { ArrowUpRight, Github } from "lucide-react";
 import SectionHeading from "../components/SectionHeading";
 import AnimatedContent from "../components/AnimatedContent";
+import Antigravity from "../components/Antigravity";
+import "../background-animation.css";
 
 const projects = [
   {
@@ -54,52 +56,92 @@ const projects = [
 ];
 export default function Projects() {
   return (
-    <div className="page-content inner-page">
-      <SectionHeading title="Projects" />
-      <AnimatedContent
-        distance={140}
-        direction="vertical"
-        duration={1.4}
-        ease="power3.out"
-        blur={4}
-        stagger={0.08}
-        threshold={0.1}
-      >
-      <div className="project-grid">
-        {projects.map((p) => (
-          <article className="project-card" key={p.title}>
-            <div className="project-visual">
-              <img src={p.image} alt={`${p.title} preview`} loading="lazy" />
-            </div>
-            <div className="project-body">
-              <h2>{p.title}</h2>
-              <p>{p.description}</p>
-              <div className="tag-row">
-                {p.stack.map((t) => (
-                  <span key={t}>{t}</span>
-                ))}
-              </div>
-              <div className="project-links">
-                {p.liveUrl && (
-                  <a href={p.liveUrl} aria-label="Project link" target="_blank">
-                    <ArrowUpRight size={16} /> Live Preview
-                  </a>
-                )}
-                {p.sourceUrl && (
-                  <a
-                    href={p.sourceUrl}
-                    aria-label="GitHub repository"
-                    target="_blank"
-                  >
-                    <Github size={16} /> Source Code
-                  </a>
-                )}
-              </div>
-            </div>
-          </article>
-        ))}
+    <div className="home-page">
+      {/* Full-page animated background */}
+      <div className="antigravity-background">
+        <Antigravity
+          colors={["#5227FF", "#830000", "#ffd166", "#d6065d"]}
+          colorMode="flow"
+          count={900}
+          magnetRadius={9}
+          ringRadius={7}
+          particleSize={0.36}
+          autoAnimate
+          clickRipple
+          colorSpeed={0.05}
+          particleShape="box"
+          particleVariance={1}
+          fieldMode="attract"
+          fieldStrength={10}
+          waveAmplitude={1}
+          waveCount={3}
+          waveSpeed={0.4}
+          rotationSpeed={0}
+          pulseSpeed={1.9}
+          depthFactor={1}
+          ambient={0.25}
+          lerpSpeed={0.05}
+          clickBurst
+          interactive={false}
+          intro
+          lightMode={true}
+        />
       </div>
-      </AnimatedContent>
+      <div className="page-content inner-page">
+        <SectionHeading title="Projects" />
+        <AnimatedContent
+          distance={140}
+          direction="vertical"
+          duration={1.4}
+          ease="power3.out"
+          blur={4}
+          stagger={0.08}
+          threshold={0.1}
+        >
+          <div className="project-grid">
+            {projects.map((p) => (
+              <article className="project-card" key={p.title}>
+                <div className="project-visual">
+                  <img
+                    src={p.image}
+                    alt={`${p.title} preview`}
+                    loading="lazy"
+                  />
+                </div>
+                <div className="project-body">
+                  <h2>{p.title}</h2>
+                  <p>{p.description}</p>
+                  <div className="tag-row">
+                    {p.stack.map((t) => (
+                      <span key={t}>{t}</span>
+                    ))}
+                  </div>
+                  <div className="project-links">
+                    {p.liveUrl && (
+                      <a
+                        href={p.liveUrl}
+                        aria-label="Project link"
+                        target="_blank"
+                      >
+                        <ArrowUpRight size={16} /> Live Preview
+                      </a>
+                    )}
+                    {p.sourceUrl && (
+                      <a
+                        href={p.sourceUrl}
+                        aria-label="GitHub repository"
+                        target="_blank"
+                      >
+                        <Github size={16} /> Source Code
+                      </a>
+                    )}
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </AnimatedContent>
+      </div>
     </div>
   );
 }
