@@ -4,6 +4,9 @@ import Antigravity from "../components/Antigravity";
 import "../background-animation.css";
 
 const achievementFiles = [
+  "Java Basic.webp",
+  "JavaScript Basic.webp",
+  "CSS Basic.webp",
   "Google AI Educator 4.webp",
   "Google AI Educator 3.webp",
   "Google AI Educator 2.webp",
