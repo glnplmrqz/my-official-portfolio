@@ -33,7 +33,10 @@ const homeProjects = homeProjectTitles.map((title) => {
 });
 
 const certificateFiles = [
+  "JavaScript Essentials 2.webp",
   "JavaScript Essentials 1.webp",
+  "CSS Essentials.webp",
+  "HTML Essentials.webp",
   "freeCodeCamp JavaScript Certification.webp",
   "Zuitt Bootcamp - Prompt Publish Flex Stand Out in the Job Market.webp",
   "freeCodeCamp Responsive Web Design.webp",
