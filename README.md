@@ -5,8 +5,8 @@ A personal portfolio website showcasing my background, technical skills, project
 This project serves as my personal developer portfolio and a practical opportunity to improve my frontend development skills. Through this project, I explore React component architecture, responsive web design, CSS customization, UI animations, and website deployment.
 
 ## Website Preview
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f471cf62-b735-4d2f-a285-a2b3f82fb6d6" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1748273d-089e-48d1-af5c-5160c120628e" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e2800333-5ca5-494a-8d5f-68c8e0f86bf8" />
+<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/bf73818c-6cf0-407a-a394-25893cdfc58e" />
 
 ## Features
 1. Multi-Page Layout – Separate pages for Home, About, Skills, Projects, and Achievements.
