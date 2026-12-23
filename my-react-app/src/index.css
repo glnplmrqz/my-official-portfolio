@@ -66,8 +66,9 @@ a {
   height: 58px;
   border-bottom: 1px solid var(--line);
   background: var(--bg);
-  position: sticky;
+  position: fixed;  
   top: 0;
+  width: 100%;
   z-index: 20;
 }
 
@@ -82,7 +83,7 @@ a {
 }
 
 .brand-mark {
-  font-size: 1.3rem;
+  font-size: 1.4rem;
   font-weight: 800;
   color: var(--text);
 }
@@ -119,6 +120,7 @@ a {
 /* Site Main */
 .site-main {
   min-height: calc(100vh - 110px);
+  padding-top: 58px;
 }
 
 .page-content {
@@ -683,8 +685,15 @@ a {
     gap: 13px;
     margin-right: 12px;
   }
+
   .nav-link {
     font-size: 0.8rem;
+  }
+
+  .brand-mark {
+    position: relative;
+    left: 1rem;
+    font-size: 1rem;
   }
 
   .page-content {
@@ -735,10 +744,6 @@ a {
 
   .nav-link {
     font-size: 9px;
-  }
-
-  .brand-mark {
-    font-size: 11px;
   }
 
   .hero-title {
