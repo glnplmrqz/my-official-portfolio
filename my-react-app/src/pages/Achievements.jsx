@@ -4,6 +4,8 @@ import Antigravity from "../components/Antigravity";
 import "../background-animation.css";
 
 const achievementFiles = [
+  "Frontend Developer (React).webp",
+  "React (Basic).webp",
   "JavaScript Essentials 2.webp",
   "JavaScript Essentials 1.webp",
   "CSS Essentials.webp",

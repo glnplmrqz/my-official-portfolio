@@ -33,6 +33,8 @@ const homeProjects = homeProjectTitles.map((title) => {
 });
 
 const certificateFiles = [
+  "Frontend Developer (React).webp",
+  "React (Basic).webp",
   "JavaScript Essentials 2.webp",
   "JavaScript Essentials 1.webp",
   "CSS Essentials.webp",
@@ -41,6 +43,7 @@ const certificateFiles = [
   "Zuitt Bootcamp - Prompt Publish Flex Stand Out in the Job Market.webp",
   "freeCodeCamp Responsive Web Design.webp",
   "Basic Web Development Workshop - Certificate of Participation.webp",
+  "Legacy Responsive Web Design V8.webp",
   "Foundational C Sharp with Microsoft Certificate.webp",
 ];
 
