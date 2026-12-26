@@ -7,6 +7,7 @@ import { skillGroups } from "../data/skills";
 import AnimatedContent from "../components/AnimatedContent";
 import Antigravity from "../components/Antigravity";
 import "../background-animation.css";
+import TextType from "../components/TextType";
 
 const skillLogos = skillGroups.flatMap(({ items }) =>
   items.map(({ name, image }) => ({
@@ -60,7 +61,7 @@ export default function Home() {
         <Antigravity
           colors={["#5227FF", "#830000", "#ffd166", "#d6065d"]}
           colorMode="flow"
-          count={900} 
+          count={900}
           magnetRadius={9}
           ringRadius={7}
           particleSize={0.36}
@@ -128,7 +129,27 @@ export default function Home() {
               </div>
               <div className="profile-copy">
                 <h2>Glen Paul Marquez</h2>
-                <p>Web Developer</p>
+                <p>               
+                  <TextType
+                    text={["Full-Stack Developer"]}
+                    typingSpeed={75}
+                    pauseDuration={1500}
+                    deletingSpeed={50}
+                    deleteMode="backspace"
+                    typeEffect="none"
+                    mistakes={0}
+                    cursorStyle="none"
+                    cursorGlide
+                    showCursor
+                    cursorColor="currentColor"
+                    prefixColor="currentColor"
+                    cursorBlinkDuration={0.5}
+                    cursorCharacter="_"
+                    prefix=""
+                  >
+                    {" "}
+                  </TextType>
+                </p>
                 <div className="social-links">
                   <a
                     href="https://github.com/glnplmrqz"

@@ -6,10 +6,13 @@ import "../background-animation.css";
 const achievementFiles = [
   "Frontend Developer (React).webp",
   "React (Basic).webp",
+  "Microsoft Copilot - Transforming Everyday Office Work with AI.webp",
+  "Think Before You Click - Empowering Individuals Through Cybersecurity Awareness and Digital Protection.webp",
   "JavaScript Essentials 2.webp",
   "JavaScript Essentials 1.webp",
   "CSS Essentials.webp",
   "HTML Essentials.webp",
+  "Digital Defense - Protecting Data, Devices, and Online Accounts.webp",
   "Java Basic.webp",
   "JavaScript Basic.webp",
   "CSS Basic.webp",
