@@ -18,6 +18,7 @@ const skillLogos = skillGroups.flatMap(({ items }) =>
 );
 
 const homeProjectTitles = [
+  "Flow Resource Hub",
   "Brew Tayo Coffee Shop",
   "GLGMNHS Mock-up Website",
   "Colegio de Montalban Mock-up Website",
@@ -129,7 +130,7 @@ export default function Home() {
               </div>
               <div className="profile-copy">
                 <h2>Glen Paul Marquez</h2>
-                <p>               
+                <div className="profile-role">               
                   <TextType
                     text={["Full-Stack Developer"]}
                     typingSpeed={75}
@@ -149,7 +150,7 @@ export default function Home() {
                   >
                     {" "}
                   </TextType>
-                </p>
+                </div>
                 <div className="social-links">
                   <a
                     href="https://github.com/glnplmrqz"

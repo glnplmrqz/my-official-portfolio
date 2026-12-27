@@ -1,5 +1,14 @@
 export const projects = [
   {
+    title: "Flow Resource Hub",
+    type: "Simple Personal Project",
+    description:
+      "A curated, searchable React + Bootstrap directory of essential web development, design, learning, and AI tools—organized by category with instant filtering and keyboard shortcuts.",
+    image: "/projects/flow-resource-hub.png",
+    stack: ["React", "Bootstrap"]
+  },
+
+  {
     title: "Brew Tayo Coffee Shop",
     type: "Simple Personal Project",
     description:

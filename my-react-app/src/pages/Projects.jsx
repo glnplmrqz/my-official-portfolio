@@ -5,6 +5,16 @@ import Antigravity from "../components/Antigravity";
 import "../background-animation.css";
 
 const projects = [
+ {
+    title: "Flow Resource Hub",
+    description:
+      "A curated, searchable React + Bootstrap directory of essential web development, design, learning, and AI tools—organized by category with instant filtering and keyboard shortcuts.",
+    image: "/projects/flow-resource-hub.png",
+    stack: ["React", "Bootstrap"],
+    liveUrl: "https://flow-resource-hub.vercel.app/",
+    sourceUrl: "https://github.com/glnplmrqz/flow-resource-hub",
+  },
+
   {
     title: "Brew Tayo Coffee Shop",
     description:
