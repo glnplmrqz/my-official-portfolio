@@ -3,7 +3,7 @@ export const projects = [
     title: "Flow Resource Hub",
     type: "Simple Personal Project",
     description:
-      "A curated, searchable React + Bootstrap directory of essential web development, design, learning, and AI tools—organized by category with instant filtering and keyboard shortcuts.",
+      "Flow Resource Hub is a student-focused productivity resource directory that brings together useful websites and digital tools in one convenient platform. It helps students discover online resources for learning, research, note-taking, designing, writing, and managing their academic activities. Whether you're working on an assignment, conducting research, creating a presentation, or organizing your study schedule, Flow Resource Hub makes it easier to find the right tools.",
     image: "/projects/flow-resource-hub.png",
     stack: ["React", "Bootstrap"]
   },

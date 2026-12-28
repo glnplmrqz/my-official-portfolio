@@ -9,13 +9,15 @@ import Antigravity from "../components/Antigravity";
 import "../background-animation.css";
 import TextType from "../components/TextType";
 
-const skillLogos = skillGroups.flatMap(({ items }) =>
-  items.map(({ name, image }) => ({
-    src: image,
-    alt: `${name} logo`,
-    title: name,
-  })),
-);
+const skillLogos = skillGroups
+  .flatMap(({ items }) =>
+    items.map(({ name, image }) => ({
+      src: image,
+      alt: `${name} logo`,
+      title: name,
+    })),
+  )
+  .sort((a, b) => a.title.localeCompare(b.title));
 
 const homeProjectTitles = [
   "Flow Resource Hub",
@@ -130,7 +132,7 @@ export default function Home() {
               </div>
               <div className="profile-copy">
                 <h2>Glen Paul Marquez</h2>
-                <div className="profile-role">               
+                <div className="profile-role">
                   <TextType
                     text={["Full-Stack Developer"]}
                     typingSpeed={75}

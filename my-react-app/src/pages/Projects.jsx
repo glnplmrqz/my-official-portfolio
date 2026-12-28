@@ -5,10 +5,10 @@ import Antigravity from "../components/Antigravity";
 import "../background-animation.css";
 
 const projects = [
- {
+  {
     title: "Flow Resource Hub",
     description:
-      "A curated, searchable React + Bootstrap directory of essential web development, design, learning, and AI tools—organized by category with instant filtering and keyboard shortcuts.",
+      "Flow Resource Hub is a student-focused productivity resource directory that brings together useful websites and digital tools in one convenient platform. It helps students discover online resources for learning, research, note-taking, designing, writing, and managing their academic activities. Whether you're working on an assignment, conducting research, creating a presentation, or organizing your study schedule, Flow Resource Hub makes it easier to find the right tools.",
     image: "/projects/flow-resource-hub.png",
     stack: ["React", "Bootstrap"],
     liveUrl: "https://flow-resource-hub.vercel.app/",
@@ -64,6 +64,7 @@ const projects = [
     sourceUrl: "https://github.com/glnplmrqz/website-shs",
   },
 ];
+
 export default function Projects() {
   return (
     <div className="home-page">
@@ -108,46 +109,48 @@ export default function Projects() {
           stagger={0.08}
           threshold={0.1}
         >
-          <div className="project-grid">
+          <div className="project-grid-bootstrap row g-3">
             {projects.map((p) => (
-              <article className="project-card" key={p.title}>
-                <div className="project-visual">
-                  <img
-                    src={p.image}
-                    alt={`${p.title} preview`}
-                    loading="lazy"
-                  />
-                </div>
-                <div className="project-body">
-                  <h2>{p.title}</h2>
-                  <p>{p.description}</p>
-                  <div className="tag-row">
-                    {p.stack.map((t) => (
-                      <span key={t}>{t}</span>
-                    ))}
+              <div className="col-12 col-md-6 d-flex" key={p.title}>
+                <article className="project-card d-flex flex-column h-100 w-100">
+                  <div className="project-visual">
+                    <img
+                      src={p.image}
+                      alt={`${p.title} preview`}
+                      loading="lazy"
+                    />
                   </div>
-                  <div className="project-links">
-                    {p.liveUrl && (
-                      <a
-                        href={p.liveUrl}
-                        aria-label="Project link"
-                        target="_blank"
-                      >
-                        <ArrowUpRight size={16} /> Live Preview
-                      </a>
-                    )}
-                    {p.sourceUrl && (
-                      <a
-                        href={p.sourceUrl}
-                        aria-label="GitHub repository"
-                        target="_blank"
-                      >
-                        <Github size={16} /> Source Code
-                      </a>
-                    )}
+                  <div className="project-body d-flex flex-column flex-grow-1">
+                    <h2>{p.title}</h2>
+                    <p className="mb-3">{p.description}</p>
+                    <div className="tag-row mt-auto mb-3">
+                      {p.stack.map((t) => (
+                        <span key={t}>{t}</span>
+                      ))}
+                    </div>
+                    <div className="project-links">
+                      {p.liveUrl && (
+                        <a
+                          href={p.liveUrl}
+                          aria-label="Project link"
+                          target="_blank"
+                        >
+                          <ArrowUpRight size={16} /> Live Preview
+                        </a>
+                      )}
+                      {p.sourceUrl && (
+                        <a
+                          href={p.sourceUrl}
+                          aria-label="GitHub repository"
+                          target="_blank"
+                        >
+                          <Github size={16} /> Source Code
+                        </a>
+                      )}
+                    </div>
                   </div>
-                </div>
-              </article>
+                </article>
+              </div>
             ))}
           </div>
         </AnimatedContent>
