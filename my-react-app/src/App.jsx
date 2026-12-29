@@ -20,7 +20,7 @@ export default function App() {
 
   // For Loading
   useEffect(() => {
-    const timer = window.setTimeout(() => setIsLoading(false), 1800);
+    const timer = window.setTimeout(() => setIsLoading(false), 1500);
     return () => window.clearTimeout(timer);
   }, []);
 

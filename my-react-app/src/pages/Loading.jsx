@@ -1,24 +1,28 @@
+import { useEffect } from 'react';
 import '../loading.css';
 
-export default function Loading() {
+export default function Loading({
+  imageSrc = '/images/chibi.png',
+}) {
+
   return (
-    <div className="loading-screen" role="status" aria-label="Loading portfolio">
-      <div className="loader" aria-hidden="true">
-        <svg viewBox="0 0 80 80">
-          <circle r="32" cy="40" cx="40" id="test"></circle>
-        </svg>
-      </div>
+    <div className="coding-loader-screen">
+      <div className="loader-scene">
+        <div className="scene-glow" />
+        <div className="floor-ring" />
 
-      <div className="loader triangle" aria-hidden="true">
-        <svg viewBox="0 0 86 80">
-          <polygon points="43 8 79 72 7 72"></polygon>
-        </svg>
-      </div>
+        <div className="code-bubble">&lt;/&gt;</div>
+        <span className="star star-left">★</span>
+        <span className="star star-right">★</span>
+        <span className="burst burst-1" />
+        <span className="burst burst-2" />
+        <span className="burst burst-3" />
 
-      <div className="loader" aria-hidden="true">
-        <svg viewBox="0 0 80 80">
-          <rect height="64" width="64" y="8" x="8"></rect>
-        </svg>
+        <img
+          src={imageSrc}
+          alt="Loading character"
+          className="chibi-avatar"
+        />
       </div>
     </div>
   );
