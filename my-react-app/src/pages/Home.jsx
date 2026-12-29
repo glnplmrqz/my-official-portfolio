@@ -1,4 +1,6 @@
-import { Github, Linkedin, Mail, Send, ArrowUpRight } from "lucide-react";
+import {ArrowUpRight } from "lucide-react";
+import {FaGithub, FaLinkedin, FaTelegramPlane} from 'react-icons/fa';
+import {IoMail} from 'react-icons/io5';
 import { Link } from "react-router-dom";
 import PixelTransition from "../components/PixelTransition";
 import LogoLoop from "../components/LogoLoop";
@@ -22,8 +24,6 @@ const skillLogos = skillGroups
 const homeProjectTitles = [
   "Flow Resource Hub",
   "Brew Tayo Coffee Shop",
-  "GLGMNHS Mock-up Website",
-  "Colegio de Montalban Mock-up Website",
 ];
 
 const homeProjects = homeProjectTitles.map((title) => {
@@ -159,14 +159,14 @@ export default function Home() {
                     aria-label="GitHub"
                     target="_blank"
                   >
-                    <Github size={17} />
+                    <FaGithub size={20}/>
                   </a>
                   <a
                     href="https://www.linkedin.com/in/glnplmrqz"
                     aria-label="LinkedIn"
                     target="_blank"
                   >
-                    <Linkedin size={17} />
+                    <FaLinkedin size={20}/>
                   </a>
                   <a
                     href="https://t.me/glnplmrqz"
@@ -174,14 +174,14 @@ export default function Home() {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <Send size={17} />
+                    <FaTelegramPlane size={20}/>
                   </a>
                   <a
                     href="mailto:glenpaulmarquez01@gmail.com"
                     aria-label="Email"
                     target="_blank"
                   >
-                    <Mail size={17} />
+                    <IoMail size={20}/>
                   </a>
                 </div>
               </div>

@@ -13,6 +13,7 @@
   --strong: rgb(88, 88, 243);
   --buttonBackground: #111;
   --buttonFontColor: #fff;
+  --social-link-button: #555;
 }
 
 /* Dark Mode */
@@ -20,13 +21,14 @@
   --bg: #000;
   --surface: #181d24;
   --text: #eef1f5;
-  --muted: #f3f3f3;
+  --muted: #f7f7f7;
   --line: #2a3039;
   --soft: #202630;
   --shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
   --strong: rgb(255, 255, 55);
   --buttonBackground: #fffbfb;
   --buttonFontColor: #333;
+  --social-link-button: #fff;
 }
 
 * {
@@ -188,15 +190,16 @@ a {
 .social-links {
   display: flex;
   gap: 8px;
-  color: var(--buttonBackground);
+  color: var(--social-link-button);
 }
 
 .social-links a {
-   transition: color 0.3s ease-in-out;
+   transition: all 0.3s ease-in-out;
 }
 
 .social-links a:hover {
   color: var(--strong);
+  transform: translateY(-3px);
 }
 
 .hero-title {
