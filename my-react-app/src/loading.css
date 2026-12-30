@@ -1,3 +1,4 @@
+/* Loading CSS using Chibi Image */
 .coding-loader-screen {
   position: fixed;
   inset: 0;
@@ -7,7 +8,6 @@
   justify-content: center;
   background: radial-gradient(circle at 50% 42%, #0d2259 0%, #06102c 52%, #03091a 100%);
   color: #ffffff;
-  font-family: system-ui, -apple-system, sans-serif;
   overflow: hidden;
   z-index: 9999;
 }
@@ -48,6 +48,7 @@
   background: radial-gradient(ellipse, rgba(72, 118, 255, 0.25) 0%, transparent 70%);
 }
 
+/* Chibi Avatar Style */
 .chibi-avatar {
   position: relative;
   z-index: 3;
@@ -141,6 +142,7 @@
   animation-delay: 0.4s;
 }
 
+/* Animation */
 @keyframes chibiFloat {
   0%, 100% { transform: translateY(0px) scaleY(1); }
   50% { transform: translateY(-7px) scaleY(1.015); }
